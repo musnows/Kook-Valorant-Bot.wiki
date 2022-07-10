@@ -1,0 +1,97 @@
+# 如何开始？
+
+保证你的Linux中`Python`版本高于`3.8`，执行下面的安装库命令
+
+~~~
+pip install khl.py
+pip install valorant
+pip install requests
+~~~
+
+> Q：为何`khl.py`只需要3.6.8以上版本，而本仓库需要3.8+？
+>
+> A：因为valorant的第三方`Python Api`需要3.8+版本
+
+建议根据[khl.py](https://github.com/TWT233/khl.py)的`example`教程，学习KOOK机器人的基本搭建（很简单的，相信我）
+
+如果你已经学习完了所有example，那么本仓库的内容对于你来说就是不难的！
+
+我会添加一些只有本仓库中包含的内容的代码解释，方便你来搭建你自己的kook机器人！
+
+### 1.克隆本仓库
+
+准备好Linux下的git，克隆本仓库
+
+~~~
+git clone https://github.com/Aewait/Valorant-kaiheila-bot.git
+~~~
+
+### 2.配置config文件
+
+在`code`路径下创建`config`文件夹，并在其中创建`config.json`，将你的`token`写入其中
+
+~~~
+{
+  "token": "你的token",
+  "verify_token": "",
+  "encrypt_key": ""
+}
+~~~
+
+总结一下，本仓库需要手动配置的文件有这些。没有特殊标明的情况下，所有json文件**格式同上**。
+
+| 文件路径                    | 功能                                                         |
+| --------------------------- | ------------------------------------------------------------ |
+| code/config/config.json     | 存放KOOK的机器人token：[KOOK开发者页面](https://developer.kaiheila.cn/doc/intro) |
+| code/config/valorant.json   | 存放拳头开发者api-key：[Roit Develop](https://developer.riotgames.com/) |
+| code/config/caiyun.json     | 存放彩云小译的api-key：[彩云](https://docs.caiyunapp.com/blog/2018/09/03/lingocloud-api/#python-%E8%B0%83%E7%94%A8) |
+| code/config/color_emoji.txt | 存放`code/main.py`中自动给用户上角色功能相关的emoji          |
+
+这些文件已经被我写入了`.gitignore`，所以在本仓库中你是看不到该文件夹的。这也保证当我们把代码托管到`gitee/github/gitlab`等平台上时，自己的`token`不会泄漏
+
+### 3.让机器人跑起来！
+
+
+* 直接运行机器人
+
+当你完成上面两步后，即可`cd`进入`code`目录，执行运行命令
+
+~~~
+python main.py
+~~~
+
+但是这样，你会发现程序在shell中挂起，且关闭终端后机器人会停止运行
+
+* 让机器人后台运行
+
+下面这个代码的功能是让机器人在Linux后台运行，并将输出内容写入`code/log`路径下的`bot.log`文件。为了不让机器人的log也被他人看到，我也将log类型文件写入了`.gitignore`
+```
+nohup python -u main.py>./log/bot.log 2>&1&
+```
+执行后，Linux会给你返回一个进程编号（建议先用`python main.py`直接运行，确认无bug后再执行上面的命令）
+
+* 找到后台运行的机器人并让其下岗
+
+我们可以通过`ps -e`查看当前正在运行的进程，但这样的缺点是，当你关闭shell后，下一次再打开，就会发现之前的进程貌似不见了。
+
+这时候就可以用下面这个语句来**具体定位**之前已经在运行的后台程序
+
+~~~
+ps -aux|grep main.py|grep -v grep 
+~~~
+
+当你想让机器人下岗的时候，可以使用下面这个指令
+
+```
+kill -9 进程号
+```
+
+注意：如果你需要修改代码并测试新功能，请一定要先终止先前在后台运行的程序。否则你修改后的代码，即使使用`python main.py`运行，其功能也是无法生效的
+
+----
+
+# 起飞！
+
+好了！配置完本页面的内容，想必你的bot已经可以**正常起步**了！
+
+让我们来看看本仓库里面一些函数的对应功能吧！
