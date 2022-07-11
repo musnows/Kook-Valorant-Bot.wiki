@@ -1,12 +1,12 @@
 # 翻译功能实现
 
-打开[[code/translate.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/main/code/translate.py)](https://github.com/Aewait/Valorant-Kook-Bot/blob/main/code/translate.py)，这便是本仓库中翻译代码的实现。
+打开[code/translate.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/main/code/translate.py)，这便是本仓库中翻译代码的实现。
 
-其中第一部分有道翻译的代码来自[[Many-Translaters项目](https://github.com/Chinese-boy/Many-Translaters)](https://github.com/Chinese-boy/Many-Translaters)，该项目上一次维护是在4年前，且里面的部分代码已经无法使用。该代码属于一个白嫖产物，稳定性未知。
+其中第一部分有道翻译的代码来自[Many-Translaters项目](https://github.com/Chinese-boy/Many-Translaters)，该项目上一次维护是在4年前，且里面的部分代码已经无法使用。该代码属于一个白嫖产物，稳定性未知。
 
 为了不让我的bot在有道翻译接口失效后直接没有了翻译功能，这里我使用了**彩云小译**来作“备胎”
 
-> 你可以在**彩云小译**的官网上找到[[api文档](https://docs.caiyunapp.com/blog/2018/09/03/lingocloud-api/#python-%E8%B0%83%E7%94%A8)](https://docs.caiyunapp.com/blog/2018/09/03/lingocloud-api/#python-%E8%B0%83%E7%94%A8)，内部包含了一个Python代码示例，开箱即用！免费用户申请的`api-key`，每月有100w字符的免费额度，对于我们的bot算是够用了。
+> 你可以在**彩云小译**的官网上找到[api文档](https://docs.caiyunapp.com/blog/2018/09/03/lingocloud-api/#python-%E8%B0%83%E7%94%A8)，内部包含了一个Python代码示例，开箱即用！免费用户申请的`api-key`，每月有100w字符的免费额度，对于我们的bot算是够用了。
 
 ## 1.关于aiohttp和requests的优劣
 
@@ -33,7 +33,7 @@ async with aiohttp.ClientSession() as session:
 
 ## 2.利用抛异常机制更改翻译引擎
 
-看到[[main.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/main/code/main.py)](https://github.com/Aewait/Valorant-Kook-Bot/blob/main/code/main.py)中的`translate`部分，这里我`import`了`translate.py`中的相关函数，随后使用`bot.command`来调用这两个函数。那么如何让bot在有道翻译接口寄了的时候，自动去找备胎彩云小译呢？
+看到[main.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/main/code/main.py)中的`translate`部分，这里我`import`了`translate.py`中的相关函数，随后使用`bot.command`来调用这两个函数。那么如何让bot在有道翻译接口寄了的时候，自动去找备胎彩云小译呢？
 
 * 简单了解抛异常
 
