@@ -19,6 +19,8 @@ async def world(msg: Message):
 
 ### 在主文件中要怎么写？
 
+>主文件：包含`bot.run`的文件
+
 现在我们的支线文件中已经有一个函数的实现了，在主文件中只需要`import`支线文件的函数后，实现`bot.command`让机器人调用这条命令就行
 
 ~~~python
