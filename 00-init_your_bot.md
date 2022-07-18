@@ -2,6 +2,8 @@
 
 保证你的Linux中`Python`版本高于`3.8`，执行下面的安装库命令
 
+更新Python的方法可以参考本wiki的 [03-How_to_update_Python](https://github.com/Aewait/Valorant-Kook-Bot/wiki/03-How_to_update_Python)
+
 ~~~
 pip install khl.py
 pip install valorant
