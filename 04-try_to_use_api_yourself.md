@@ -39,9 +39,6 @@ icon | string | 游戏图标
 
 ## 2.post创建游戏
 
-更新/删除机器人动态我封装成了一个`bot.command`，更加方便直接通过命令调用
->具体代码详见`code/status.py`
-
 下面这个代码就是一个带参数的`aiohttp`请求的示例
 
 传入游戏名和图标（直接传图片url即可）来创建一个游戏，供我们的机器人调用
@@ -73,6 +70,10 @@ loop.run_until_complete(asyncio.wait(tasks))
 ## 3.post更新/删除机器人动态
 看完上面两个，你应该学会了如何调用官方的库并给它传参了
 
-关于更新/删除机器人动态以及音乐动态的内容，直接看本仓库的[code/status.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/develop/code/status.py)即可
+更新/删除机器人动态我封装成了一个`bot.command`，更加方便直接通过命令调用
+
+* 直接看本仓库的[code/status.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/develop/code/status.py)即可
+* `bot.command`部分见[code/main.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/develop/code/main.py)
+
 
 我相信你能看懂哒！
