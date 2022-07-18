@@ -1,8 +1,8 @@
 ## 一次瞎升级python导致的错误记录
 
-本`README`和这个文件夹没有任何关系，只是写出来给自己留档做个记录
+本人所用系统为`CentOS 7.6`
 
-This `REAMDE` has nothing to do with this folder and screenshot, just write it out for myself to keep in mind.
+建议在子用户里面操作，而不要直接用root用户
 
 ### 1.不要瞎改配置文件
 
