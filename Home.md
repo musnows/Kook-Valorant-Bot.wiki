@@ -1,12 +1,21 @@
-Welcome to the Valorant-kaiheila-bot wiki!  欢迎来到本WIKI，你可以在这里查看关于本项目的一些信息
+👏Welcome to the Valorant-kaiheila-bot wiki!
+
+🎉欢迎来到本WIKI，你可以在这里查看关于本项目的一些信息
 
 ----
+### Information
 
-因为本人没有学过Python，秉承前人栽树后人乘凉的精神，本仓库的所有教程都尽量保证有**一定编程基础**的没有学习Python的萌新都能看懂
+因为本人没有学过Python，秉承前人栽树后人乘凉的精神：
+
+* 本仓库的所有教程都尽量保证有**一定编程基础**的没有学习Python的萌新都能看懂。
+* 同时还会涉及到一些Linux平台的操作，如果你使用的是windows，则可以不管这部分内容😂
 
 在我查找资料学习的时候，就遇到了非常多摸棱两可的内容。大多数都是作者不写清楚适用范围的结果。
->比如某些`valorant本地api`仓库的README压根没有注明这是只能在本地使用的api，非常浪费别人时间——因为别人需要去试错。不知你能否体会兴致勃勃地把一个包下下来，结果发现它没有用的感受吗？作者只需要在仓库README里面加一句`This API can only be used on local clients `就可以节省你的试错时间。
 
-**多说无益，直接开始吧**！
+>比如某些`valorant本地api`仓库的README压根没有注明这是只能在本地使用的api，非常浪费别人时间——因为别人需要去试错。
+>不知你能否体会**兴致勃勃**地把一个包下下来，结果发现它**没有用**的感受吗？而仓库作者只需要在README里面加一句`This API can only be used on local clients `就可以节省你的试错时间。
+
+
+### 多说无益，直接开始吧！
 
 注：在[khl.py](https://github.com/TWT233/khl.py/tree/main/example)的example中包含的内容，本wiki不再阐述
