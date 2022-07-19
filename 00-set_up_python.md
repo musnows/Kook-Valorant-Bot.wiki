@@ -89,6 +89,8 @@ print('hello world')
 
 ## 2.Linux平台
 
-关于Linux平台的Python环境搭建，可以参考[01-How_to_update_Python](https://github.com/Aewait/Valorant-Kook-Bot/wiki/01-How_to_update_Python)
+关于Linux平台的Python环境搭建，可以参考[01-Linux_install_python](https://github.com/Aewait/Valorant-Kook-Bot/wiki/01-Linux_install_python)
+
+请**不要**直接使用ROOT用户操作！！
 
 这里就不多说啦！
