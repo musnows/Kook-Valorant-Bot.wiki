@@ -68,7 +68,7 @@ python3 main.py
 
 下面这个代码的功能是让机器人在Linux后台运行，并将输出内容写入`code/log`路径下的`bot.log`文件。为了不让机器人的log也被他人看到，我也将log类型文件写入了`.gitignore`
 ```
-nohup python3 -u main.py>./log/bot.log 2>&1&
+nohup python3 -u main.py >> ./log/bot.log 2>&1&
 ```
 执行后，Linux会给你返回一个进程编号（建议先用`python main.py`直接运行，确认无bug后再执行上面的命令）
 
