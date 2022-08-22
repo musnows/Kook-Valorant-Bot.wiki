@@ -5,9 +5,7 @@
 更新Python的方法可以参考本wiki的 [01-How_to_update_Python](https://github.com/Aewait/Valorant-Kook-Bot/wiki/01-How_to_update_Python)
 
 ~~~
-pip install khl.py
-pip install valorant
-pip install requests
+pip install -r requirements.txt
 ~~~
 
 > Q：为何`khl.py`只需要3.6.8以上版本，而本仓库需要3.8+？
