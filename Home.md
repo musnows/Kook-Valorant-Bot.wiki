@@ -1,4 +1,4 @@
-👏Welcome to the Valorant-kaiheila-bot wiki!
+👏Welcome to the Kook-Valorant-Bot wiki!
 
 🎉欢迎来到本WIKI，你可以在这里查看关于本项目的一些信息
 
