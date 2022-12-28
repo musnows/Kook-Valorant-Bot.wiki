@@ -5,7 +5,7 @@
 更新Python的方法可以参考本wiki的 [01-How_to_update_Python](https://github.com/Aewait/Valorant-Kook-Bot/wiki/01-How_to_update_Python)
 
 ~~~
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ~~~
 
 > Q：为何`khl.py`只需要3.6.8以上版本，而本仓库需要3.8+？
@@ -68,7 +68,7 @@ python3 main.py
 ```
 nohup python3 -u main.py >> ./log/bot.log 2>&1&
 ```
-执行后，Linux会给你返回一个进程编号（建议先用`python main.py`直接运行，确认无bug后再执行上面的命令）
+执行后，Linux会给你返回一个进程编号（建议先用`python3 main.py`直接运行，确认无bug后再执行上面的命令）
 
 * 找到后台运行的机器人并让其下岗
 
