@@ -1,6 +1,6 @@
 # 翻译功能实现
 
-打开[code/translate.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/main/code/translate.py)，这便是本仓库中翻译代码的实现。
+打开 [code/endpoints/translate.py](https://github.com/Aewait/Kook-Valorant-Bot/blob/develop/code/endpoints/translate.py)，这便是本仓库中翻译代码的实现。
 
 其中第一部分有道翻译的代码来自[Many-Translaters项目](https://github.com/Chinese-boy/Many-Translaters)，该项目上一次维护是在4年前，且里面的部分代码已经无法使用。该代码属于一个白嫖产物，稳定性未知。
 
