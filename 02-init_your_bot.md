@@ -45,7 +45,7 @@ git clone https://github.com/Aewait/Valorant-kaiheila-bot.git
 | code/config/config.json     | 存放KOOK的机器人token：[KOOK开发者页面](https://developer.kaiheila.cn/doc/intro) |
 | ~code/config/valorant.json~ | ~存放拳头开发者api-key：[Roit Develop](https://developer.riotgames.com/)~ 目前需要使用该api的代码都已被删除 |
 | code/config/caiyun.json     | 存放彩云小译的api-key：[彩云](https://docs.caiyunapp.com/blog/2018/09/03/lingocloud-api/#python-%E8%B0%83%E7%94%A8) |
-| code/config/color_emoji.txt | 存放`code/main.py`中自动给用户上角色功能相关的emoji          |
+| [code/config/color_emoji.json](https://github.com/Aewait/Kook-Valorant-Bot/blob/develop/code/config/color_emoji.json) | 存放`code/main.py`中自动给用户上角色功能相关的emoji以及`msg_id/guild_id`       |
 
 这些文件已经被我写入了`.gitignore`，所以在本仓库中你是看不到该文件夹的。这也保证当我们把代码托管到`gitee/github/gitlab`等平台上时，自己的`token`不会泄漏
 
