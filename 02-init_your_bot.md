@@ -30,21 +30,23 @@ git clone https://github.com/Aewait/Valorant-kaiheila-bot.git
 
 在`code`路径下创建`config`文件夹，并在其中创建`config.json`，将你的`token`写入其中
 
-~~~
+~~~json
 {
-  "token": "你的token",
-  "verify_token": "",
-  "encrypt_key": ""
+  "token": "bot websocket token",
+  "img_upload_token": "用来上传图片进行测试的bot websocket token建议新开一个不用的bot",
+  "caiyun":"彩云小译的token",
+  "master_id":"bot作者的user_id，用于控制只有bot作者才能用的命令",
+  "debug_ch":"用于发送debug消息的文字频道id"
 }
 ~~~
 
-总结一下，本仓库需要手动配置的文件有这些。没有特殊标明的情况下，所有json文件**格式同上**。
+总结一下，本仓库需要手动配置的文件有下面两个，其中`color_emoji.json`在仓库中有示例文件
 
 | 文件路径                    | 功能                                                         |
 | --------------------------- | ------------------------------------------------------------ |
-| code/config/config.json     | 存放KOOK的机器人token：[KOOK开发者页面](https://developer.kaiheila.cn/doc/intro) |
+| code/config/config.json     | 存放本机器人的基本配置：[KOOK开发者页面](https://developer.kaiheila.cn/doc/intro) |
 | ~code/config/valorant.json~ | ~存放拳头开发者api-key：[Roit Develop](https://developer.riotgames.com/)~ 目前需要使用该api的代码都已被删除 |
-| code/config/caiyun.json     | 存放彩云小译的api-key：[彩云](https://docs.caiyunapp.com/blog/2018/09/03/lingocloud-api/#python-%E8%B0%83%E7%94%A8) |
+| ~code/config/caiyun.json~     | ~存放彩云小译的api-key：[彩云](https://docs.caiyunapp.com/blog/2018/09/03/lingocloud-api/#python-%E8%B0%83%E7%94%A8)~ 已使用`config.json`代替 |
 | [code/config/color_emoji.json](https://github.com/Aewait/Kook-Valorant-Bot/blob/develop/code/config/color_emoji.json) | 存放`code/main.py`中自动给用户上角色功能相关的emoji以及`msg_id/guild_id`       |
 
 这些文件已经被我写入了`.gitignore`，所以在本仓库中你是看不到该文件夹的。这也保证当我们把代码托管到`gitee/github/gitlab`等平台上时，自己的`token`不会泄漏
