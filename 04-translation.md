@@ -88,7 +88,8 @@ async def translate(msg: Message,*arg):
 
 这里的`" ".jion(arg)`代表用空格来分隔每一个参数，这样才能拼出一个完整的英文句子！
 
-![tl](https://s1.ax1x.com/2022/07/11/jcBsFx.png)
+<img src="https://user-images.githubusercontent.com/87506951/210287892-c33759f0-d419-4bd2-9e6d-d4dfd855d7bf.png" weight="200px">
+
 
 好了，基本的单句翻译已经写好了，但我们还可以整点花活，让bot可以实时翻译某一个文字频道内的所有消息！
 
@@ -110,6 +111,30 @@ bot可以在`msg.ctx.channel.id`中获取到用户所在文字频道的id，并�
 
 具体的代码实现可以查看`main.py`中`translate`相关部分的函数
 
+## 5.处理met和rol消息
+
+为了避免冲突，机器人不应该翻译 `@xx用户`和`@xx角色` 的消息，在kook的后台，机器人会接收到 `(met)user_id(met)/(rol)role_id(rol)` 格式的文字；
+
+用下面的代码处理，可以将这两个串替换成空串，不进行翻译
+
+```python
+# 单独处理met和rol消息，不翻译这部分内容
+def deleteByStartAndEnd(s, start, end):
+    # 找出两个字符串在原始字符串中的位置
+    # 开始位置是：开始始字符串的最左边第一个位置；
+    # 结束位置是：结束字符串的最右边的第一个位置
+    while s.find(start) != -1:
+        x1 = s.find(start)
+        x2 = s.find(end, x1 + 5) + len(end)  # s.index()函数算出来的是字符串的最左边的第一个位置，所以需要加上长度找到末尾
+        # 找出两个字符串之间的内容
+        x3 = s[x1:x2]
+        # 将内容替换为空字符串s
+        s = s.replace(x3, "")
+
+    print(f'Handel{start}: {s}')
+    return s
+```
+
 ----
 
 # 结语
@@ -117,5 +142,3 @@ bot可以在`msg.ctx.channel.id`中获取到用户所在文字频道的id，并�
 使用实时翻译可以实现一些好玩的事情：比如把一句话来回翻译N遍进行“提纯”
 
 （非常无聊了属于是）
-
-![rltl](https://s1.ax1x.com/2022/07/11/jcri5t.png)
