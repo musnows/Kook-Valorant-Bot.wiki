@@ -85,8 +85,8 @@ loop.run_until_complete(asyncio.wait(tasks))
 
 更新/删除机器人动态我封装成了一个`bot.command`，更加方便直接通过命令调用
 
-* 直接看本仓库的[code/status.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/develop/code/status.py)即可
-* `bot.command`部分见[code/main.py](https://github.com/Aewait/Valorant-Kook-Bot/blob/develop/code/main.py)
+* 直接看本仓库的 [code/endpoints/KookApi.py](https://github.com/Aewait/Kook-Valorant-Bot/blob/8cd54f7d393475bb21e1fd7db0c2174d006a6c81/code/endpoints/KookApi.py#L16-L40) 即可
+* `bot.command`部分见 [code/main.py](https://github.com/Aewait/Kook-Valorant-Bot/blob/8cd54f7d393475bb21e1fd7db0c2174d006a6c81/code/main.py#L410-L445)
 
 
 我相信你能看懂哒！
