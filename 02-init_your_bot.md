@@ -26,6 +26,8 @@ pip3 install -r requirements.txt
 git clone https://github.com/Aewait/Valorant-kaiheila-bot.git
 ~~~
 
+如果想使用最新的commit和新功能，请切换到develop分支
+
 ### 2.配置config文件
 
 在`code`路径下创建`config`文件夹，并在其中创建`config.json`，将你的`token`写入其中
@@ -88,7 +90,7 @@ ps -aux|grep main.py|grep -v grep
 kill -9 进程号
 ```
 
-注意：如果你需要修改代码并测试新功能，请一定要先终止先前在后台运行的程序。否则你修改后的代码，即使使用`python main.py`运行，其功能也是无法生效的
+注意：如果你需要修改代码并测试新功能，请一定要先终止先前在后台运行的程序。否则你修改后的代码，即使使用`python3 main.py`运行，其功能也是无法生效的
 
 ----
 
