@@ -64,7 +64,20 @@ loop.run_until_complete(asyncio.wait(tasks))
 ```
 如果请求没有出错，其返回结果应该和下面的相同，我们只需要记住这里的游戏id，即可让bot调用这个游戏来更新动态
 ```
-{'code': 0, 'message': '操作成功', 'data': {'id': 453027, 'name': '无畏契约', 'type': 0, 'options': '', 'kmhook_admin': False, 'icon': 'https://img.kookapp.cn/assets/2022-07/1NVv2eLQuf074074.png/icon', 'process_name': [], 'product_name': []}}
+{
+   'code': 0, 
+   'message': '操作成功',
+   'data': {
+      'id': 453027, 
+      'name': '无畏契约', 
+      'type': 0, 
+      'options': '', 
+      'kmhook_admin': False, 
+      'icon': 'https://img.kookapp.cn/assets/2022-07/1NVv2eLQuf074074.png/icon', 
+      'process_name': [], 
+      'product_name': []
+   }
+}
 ```
 
 ## 3.post更新/删除机器人动态
