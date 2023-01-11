@@ -15,3 +15,7 @@
 所以需要我们在photoshop里面把这个图片的原图进行旋转，改成一个横平竖直的长方形，再让bot来处理
 
 <img src="https://img.kookapp.cn/assets/2022-09/mRdiLpcb1K0dw08c.png" height="200px">
+
+此时画出来的图片就正常多了
+
+![image](https://user-images.githubusercontent.com/87506951/211715183-aabb6df8-c668-4a9c-b7a6-abe406a69b5e.png)
