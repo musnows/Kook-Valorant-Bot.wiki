@@ -1,0 +1,16 @@
+一些武器皮肤的图片不太适合图片粘贴，所以需要修改原视的皮肤图片，不然就会出现尴尬的bug
+
+举个例子，掠夺的爪刀图片就有点问题
+```
+掠夺印象 爪刀 level0uuid:5ac106cd-45ef-a26f-2058-f382f20c64db
+```
+在valorant api的返回值里面，这个皮肤的图片是这样的
+
+<img src="https://media.valorant-api.com/weaponskinlevels/5ac106cd-45ef-a26f-2058-f382f20c64db/displayicon.png" height="200px">
+
+处理之后的商店图片就会是这样的，非常难受
+
+<img src="https://user-images.githubusercontent.com/87506951/211711616-5d66644c-726a-44a2-93f3-c756c6c56e20.png" height="600px">
+
+所以需要我们在photoshop里面把这个图片的原图进行旋转，改成一个横平竖直的长方形，再让bot来处理
+
