@@ -19,3 +19,18 @@
 此时画出来的图片就正常多了
 
 ![image](https://user-images.githubusercontent.com/87506951/211715183-aabb6df8-c668-4a9c-b7a6-abe406a69b5e.png)
+
+除了掠夺爪刀以外，下面列出4个不好处理的皮肤图片，修改PIL画图代码，只要能适配好这几个图片，其他就问题不大
+
+```json
+{
+  "SkinsPanelLayout":{
+    "SingleItemOffers":[
+       "4875e120-4d7d-aa2a-71c5-c0851c4af00d",
+       "5ac106cd-45ef-a26f-2058-f382f20c64db",
+       "c7695ce7-4fc9-1c79-64b3-8c8f9e21571c",
+       "f35f6e13-4b7b-da38-c0de-5c91fffd584b"],
+    "SingleItemOffersRemainingDurationInSeconds":60193
+  }
+}
+```
