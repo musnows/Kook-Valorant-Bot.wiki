@@ -14,3 +14,4 @@
 
 所以需要我们在photoshop里面把这个图片的原图进行旋转，改成一个横平竖直的长方形，再让bot来处理
 
+<img src="https://img.kookapp.cn/assets/2022-09/mRdiLpcb1K0dw08c.png" height="200px">
