@@ -37,10 +37,12 @@ git clone https://github.com/Aewait/Valorant-kaiheila-bot.git
 ~~~json
 {
   "token": "bot websocket token",
-  "img_upload_token": "用来上传图片进行测试的bot websocket token建议新开一个不用的bot",
+  "img_upload_token": "用来上传图片进行测试的bot websocket token，建议新开一个不用的bot",
+  "api_bot_token":"用来上传图片进行测试的bot websocket token，建议新开一个不用的bot",
   "caiyun":"彩云小译的token",
   "master_id":"bot作者的user_id，用于控制只有bot作者才能用的命令",
   "debug_ch":"用于发送debug消息的文字频道id"
+  "img_upload_channel":"用于发送商店自定义背景图测试消息的文字频道id"
 }
 ~~~
 
