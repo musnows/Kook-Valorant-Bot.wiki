@@ -1,4 +1,4 @@
-23-01-12更新：目前采用 `start.py` 来同时启动Api和Bot
+23-01-12更新：目前采用 `start.py` 来同时启动Api和Bot。若想单独启动Api或Bot，需取消 `api.py/main.py` 的底部注释
 
 # 如何开始？
 
