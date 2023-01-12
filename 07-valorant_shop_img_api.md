@@ -1,4 +1,8 @@
-## 欢迎您使用阿狸瓦洛兰特商店Api
+# 本文档不再更新，请移步 [docs/valorant-shop-img-api.md](https://github.com/Aewait/Kook-Valorant-Bot/blob/develop/docs/valorant-shop-img-api.md)
+
+----
+
+欢迎您使用阿狸瓦洛兰特商店Api
 
 Api链接为`val.outpost54.top`。只有这一个网址！
 
