@@ -1,6 +1,11 @@
-23-01-12更新：目前采用 `start.py` 来同时启动Api和Bot。若想单独启动Api或Bot，需取消 `api.py/main.py` 的底部注释
+# 本wiki已停止更新！
 
-# 如何开始？
+请转到 [docs/init-bot](https://github.com/musnows/Kook-Valorant-Bot/blob/develop/docs/init-bot.md) 查看最新内容
+
+# 本wiki已停止更新！
+
+
+## 如何开始？
 
 保证你的Windows/Linux中`Python`版本高于`3.8`，执行下面的安装库命令
 
