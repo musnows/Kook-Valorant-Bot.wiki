@@ -33,7 +33,7 @@ yum是基于`python2.7`的，你没事把人家依赖环境改了干哈子？
 
 参考下面这个博客
 
->https://blog.csdn.net/weixin_41829333/article/details/110141988
+>https://blog.csdn.net/zltliqi/article/details/126449120
 
 ### 3.要对症下药
 
