@@ -9,7 +9,7 @@
 
 * 本仓库的所有教程都尽量保证有**一定编程基础**的没有学习Python的萌新都能看懂。
 * 同时还会涉及到一些Linux平台的操作，如果你使用的是windows，则可以不管这部分内容😂
-* 如果你的python环境已经安装完毕，可直接转到init_bot教程
+* 如果你的python环境已经安装完毕，可直接转到[init_bot教程](https://github.com/Valorant-Shop-CN/Kook-Valorant-Bot/blob/develop/docs/init-bot.md)
 
 在我查找资料学习的时候，就遇到了非常多摸棱两可的内容。大多数都是作者不写清楚适用范围的结果。
 
