@@ -1,6 +1,6 @@
 👏Welcome to the Kook-Valorant-Bot wiki!
 
-🎉欢迎来到本WIKI，你可以在这里查看关于本项目的一些信息
+🎉欢迎来到本WIKI，你可以在这里查看关于本项目的一些信息，和一部分用khl.py编写机器人的小tips
 
 ----
 ### Information
