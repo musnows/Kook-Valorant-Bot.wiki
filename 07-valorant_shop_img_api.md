@@ -1,5 +1,5 @@
 # 本文档不再更新！
-# 本文档不再更新，请移步仓库文件 [docs/valorant-shop-img-api.md](https://github.com/Valorant-Shop-CN/Kook-Valorant-Bot/blob/develop/docs/valorant-shop-img-api.md)
+### 本文档不再更新，请移步仓库文件 [docs/valorant-shop-img-api.md](https://github.com/Valorant-Shop-CN/Kook-Valorant-Bot/blob/develop/docs/valorant-shop-img-api.md)
 # 本文档不再更新！
 ----
 
