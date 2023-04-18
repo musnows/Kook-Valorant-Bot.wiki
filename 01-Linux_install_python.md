@@ -33,7 +33,8 @@ yum是基于`python2.7`的，你没事把人家依赖环境改了干哈子？
 
 参考下面这个博客
 
->https://blog.csdn.net/zltliqi/article/details/126449120
+> https://blog.csdn.net/zltliqi/article/details/126449120
+> 如果想安装`python3.10`，这个博客更好👉 https://blog.musnow.top/posts/847195816/?utm_source=github
 
 ### 3.要对症下药
 
